@@ -59,8 +59,6 @@ Kinerja model dievaluasi dan dibandingkan (antara model YOLOv4-tiny standar vs m
 * **IoU (Intersection over Union)**
 
 ### Hasil Perbandingan (Placeholder)
-*(Ganti bagian ini dengan hasil akhir setelah pelatihan selesai)*
-
 | Model | Learning Rate | mAP | Precision | Recall | F1 Score |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | YOLOv4-tiny (Standard) | 0.00261 | ... % | ... % | ... % | ... % |
